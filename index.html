@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tetris Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Tetris</h1>
+  <div id="social">
+    <p>Check out the post on X: 
+      <a href="https://x.com/jeffrey_inyang/status/1969364228126421388" target="_blank">Tetris</a>
+    </p>
+    <p>Join me on Discord: <strong>@lumpy_space_princ13973</strong></p>
+  </div>
+  <canvas id="tetris" width="240" height="400"></canvas>
+  <div id="holdContainer">
+    <span>Hold:</span>
+    <canvas id="hold" width="80" height="80"></canvas>
+  </div>
+  <canvas id="preview" width="80" height="80"></canvas>
+  <div id="btnGroup">
+    <button id="pauseBtn">Pause</button>
+    <button id="restartBtn">Restart</button>
+  </div>
+  <div id="gameOver">GAME OVER<br><small>Press Enter or Restart</small></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
